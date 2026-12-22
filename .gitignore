@@ -1,0 +1,30 @@
+# Rust build outputs
+/backend/target/
+target/
+**/*.rs.bk
+
+# Frontend dependencies & build outputs
+node_modules/
+/frontend/node_modules/
+/frontend/dist/
+dist/
+
+# Environment files & secrets (NEVER commit)
+.env
+backend/.env
+frontend/.env
+*.env.local
+
+# Local SQLite database files
+/backend/data/*.db
+/backend/data/*.db-shm
+/backend/data/*.db-wal
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
