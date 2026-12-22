@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # RustRoomsTaskManager
 
 A standalone full-stack **Rooms, Tasks & Floor-Plan Management** application built with **Rust + Axum + SQLx + SQLite** on the backend and **React + Vite + JavaScript + CSS** on the frontend.
@@ -246,3 +247,6 @@ git branch -M main
 git remote add origin https://github.com/<YOUR_USERNAME>/<NEW_REPO_NAME>.git
 git push -u origin main
 ```
+=======
+# RustRoomsTaskManager
+>>>>>>> 17b6eebed27cffd96a6b13bd51ef3e1ba1f3412f
